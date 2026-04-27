@@ -1,0 +1,22 @@
+# Vision Observation Test Results
+
+- Mode: `dry-run | run-api`
+
+## TEST-ID
+
+- `candidate_id`:
+- `status`:
+- `json_valid`:
+- `observation_only`:
+- `uncertainty_correct`:
+- `shopping_flag_correct`:
+- `body_sensitive_safe`:
+- `score`:
+- `issue_found`:
+- `fix_needed`:
+
+### Observation JSON
+
+```json
+{}
+```
